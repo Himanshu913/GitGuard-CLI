@@ -1,0 +1,5 @@
+
+colorama
+rich
+pytest
+ruff
